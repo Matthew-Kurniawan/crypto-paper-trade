@@ -18,49 +18,49 @@
   if age > pd.Timedelta(days=MAX_STALE_DAYS):
 /home/runner/work/crypto-paper-trade/crypto-paper-trade/src/live_signal.py:107: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   train_start = train_end - pd.Timedelta(days=TRAIN_DAYS)
-Live signal run @ 2026-12-28T07:33:21.094643+00:00
+Live signal run @ 2026-12-29T07:47:43.030710+00:00
   Loaded prior state for 5 assets
 
 [BTCUSDT 1d spot long_only]
   no cache, fetching from 2020-01-01 00:00:00+00:00
-  fetched 2,554 new bars
-  saved 2,554 bars to data/raw/btcusdt_spot_1d.parquet
-  trailing-365d best: macross f168h_s720h  train Sharpe=-0.43  trades=2  in_market=62%
+  fetched 2,555 new bars
+  saved 2,555 bars to data/raw/btcusdt_spot_1d.parquet
+  trailing-365d best: macross f168h_s720h  train Sharpe=-0.44  trades=3  in_market=62%
 
 [ETHUSDT 1d spot long_only]
   no cache, fetching from 2020-01-01 00:00:00+00:00
-  fetched 2,554 new bars
-  saved 2,554 bars to data/raw/ethusdt_spot_1d.parquet
-  trailing-365d best: macross f168h_s720h  train Sharpe=-0.37  trades=3  in_market=64%
+  fetched 2,555 new bars
+  saved 2,555 bars to data/raw/ethusdt_spot_1d.parquet
+  trailing-365d best: macross f168h_s720h  train Sharpe=-0.34  trades=3  in_market=64%
 
 [SOLUSDT 1d spot long_only]
   no cache, fetching from 2020-01-01 00:00:00+00:00
-  fetched 2,331 new bars
-  saved 2,331 bars to data/raw/solusdt_spot_1d.parquet
+  fetched 2,332 new bars
+  saved 2,332 bars to data/raw/solusdt_spot_1d.parquet
   trailing-365d best: macross f168h_s720h  train Sharpe=-0.54  trades=2  in_market=64%
 
 [TRXUSDT 1d spot long_only]
   no cache, fetching from 2020-01-01 00:00:00+00:00
-  fetched 2,554 new bars
-  saved 2,554 bars to data/raw/trxusdt_spot_1d.parquet
-  trailing-365d best: tsmom lb168h  train Sharpe=0.09  trades=3  in_market=93%
+  fetched 2,555 new bars
+  saved 2,555 bars to data/raw/trxusdt_spot_1d.parquet
+  trailing-365d best: tsmom lb168h  train Sharpe=0.10  trades=3  in_market=93%
 
 [RENDERUSDT 1d spot long_only]
   no cache, fetching from 2020-01-01 00:00:00+00:00
-  fetched 886 new bars
-  saved 886 bars to data/raw/renderusdt_spot_1d.parquet
-  trailing-365d best: tsmom lb720h  train Sharpe=-0.27  trades=2  in_market=72%
+  fetched 887 new bars
+  saved 887 bars to data/raw/renderusdt_spot_1d.parquet
+  trailing-365d best: tsmom lb720h  train Sharpe=-0.27  trades=2  in_market=71%
 
 Inverse-vol weights:
   TRXUSDT      30.8%
-  BTCUSDT      18.4%
+  BTCUSDT      18.5%
   ETHUSDT      18.2%
   SOLUSDT      17.6%
   RENDERUSDT   15.0%
 
 Journal: opened=0, closed=0, stopped=0, rows=37
 
-Report saved -> data/processed/live/2026-12-28.md
+Report saved -> data/processed/live/2026-12-29.md
 State updated -> data/processed/live/state.json
 Decisions logged -> data/processed/live/decisions_log.csv
 Journal -> data/processed/live/paper_trade_journal.csv
